@@ -8,7 +8,7 @@ var scnConsent=null;try{scnConsent=localStorage.getItem('scn_consent');}catch(e)
 gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:scnConsent==='granted'?'granted':'denied'});
 gtag('js',new Date());gtag('config','G-RCHRBWNEMW');
 </script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-RCHRBWNEMW"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RCHRBWNEMW"></script><script>document.addEventListener('click', function(e) { var link = e.target.closest('a[href*="payhip.com"]'); if (link && typeof gtag === 'function') { gtag('event', 'payhip_click', { transport_type: 'beacon', link_url: link.href, link_text: link.textContent.trim(), page_path: window.location.pathname }); } }, true);</script>
 
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
