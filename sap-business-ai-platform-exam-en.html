@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google Analytics 4 with Consent Mode: analytics cookies only after the visitor accepts -->
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+var scnConsent=null;try{scnConsent=localStorage.getItem('scn_consent');}catch(e){}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:scnConsent==='granted'?'granted':'denied'});
+gtag('js',new Date());gtag('config','G-RCHRBWNEMW');
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RCHRBWNEMW"></script><script>document.addEventListener('click', function(e) { var link = e.target.closest('a[href*="payhip.com"]'); if (link && typeof gtag === 'function') { gtag('event', 'payhip_click', { transport_type: 'beacon', link_url: link.href, link_text: link.textContent.trim(), page_path: window.location.pathname }); } }, true);</script>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="favicon-48x48.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta name="theme-color" content="#0d2743">
+<title>SAP Business AI Platform Exam Guide (C_BCAIP) | The AI Exam Playbook Vol. 1 | SAP Certifications Now</title>
+<meta name="description" content="The AI Exam Playbook, Vol. 1: a certification guide for SAP Business AI Platform (C_BCAIP) — the universal Autonomous Enterprise framework every new SAP AI exam shares, plus a full deep dive into the 3 Business AI pillars: Build, Contextualize &amp; Reason, Govern.">
+<meta name="keywords" content="SAP Business AI Platform exam, SAP C_BCAIP, SAP Business AI certification, SAP Joule exam, SAP Autonomous Enterprise, how to pass SAP C_BCAIP, SAP AI exam, SAP Positioning SAP Business Suite, SAP C_BCSPM, SAP C_BCBTP">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://sapcertificationsnow.github.io/sap-certifications-now/sap-business-ai-platform-exam-en.html">
+
+<meta property="og:site_name" content="SAP Certifications Now">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="SAP Business AI Platform Exam Guide (C_BCAIP) | The AI Exam Playbook Vol. 1">
+<meta property="og:description" content="The universal Autonomous Enterprise framework every new SAP AI exam shares, plus a full deep dive into the 3 Business AI pillars: Build, Contextualize &amp; Reason, Govern.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sapcertificationsnow.github.io/sap-certifications-now/sap-business-ai-platform-exam-en.html">
+<meta property="og:image" content="https://sapcertificationsnow.github.io/sap-certifications-now/og-image-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SAP Business AI Platform Exam Guide (C_BCAIP) | The AI Exam Playbook Vol. 1">
+<meta name="twitter:description" content="The universal Autonomous Enterprise framework every new SAP AI exam shares, plus a full deep dive into the 3 Business AI pillars: Build, Contextualize &amp; Reason, Govern.">
+<meta name="twitter:image" content="https://sapcertificationsnow.github.io/sap-certifications-now/og-image-en.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+
+  :root{
+    --navy-deep:#050c17;
+    --navy:#0d2743;
+    --navy-mid:#0f3057;
+    --accent:#4fc8ff;
+    --accent-deep:#3fa3e8;
+    --ink:#14355c;
+    --paper:#f6f9fc;
+    --paper-card:#ffffff;
+    --muted:#5b7186;
+    --line:#dbe4ec;
+    --savings:#1f8a5f;
+    --savings-bg:#eaf7f1;
+    --font-display:'Poppins', 'Segoe UI', system-ui, sans-serif;
+    --font-body:'Inter', 'Segoe UI', system-ui, sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:var(--font-body);
+    -webkit-font-smoothing:antialiased;
+  }
+  img,svg{max-width:100%;display:block;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px;}
+  .wrap-narrow{max-width:820px;margin:0 auto;padding:0 32px;}
+  a{color:inherit;}
+  h1,h2,h3{font-family:var(--font-display);text-wrap:balance;margin:0;}
+  p{margin:0;line-height:1.65;}
+  :focus-visible{outline:2px solid var(--accent-deep);outline-offset:3px;}
+
+  /* ---------- top bar ---------- */
+  .topbar{background:var(--navy-deep);padding:18px 0;}
+  .topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;}
+  .brand-ring{
+    width:38px;height:38px;border-radius:50%;
+    border:1.5px solid var(--accent-deep);
+    display:flex;align-items:center;justify-content:center;
+    color:#fff;font-family:var(--font-display);font-weight:700;font-size:13px;
+    flex-shrink:0;
+  }
+  .brand-word{color:#eef4f9;font-family:var(--font-display);font-weight:600;font-size:15px;letter-spacing:1.5px;}
+  .topnav{display:flex;gap:26px;font-size:14px;align-items:center;}
+  .topnav a{color:#a9bdd2;text-decoration:none;font-weight:500;}
+  .topnav a:hover{color:var(--accent);}
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;
+    background:radial-gradient(circle at 22% 18%, var(--navy-mid) 0%, var(--navy) 42%, var(--navy-deep) 100%);
+    padding:76px 0 84px;
+    overflow:hidden;
+  }
+  .hero .stars{position:absolute;inset:0;}
+  .hero .star{position:absolute;width:3px;height:3px;border-radius:50%;background:rgba(150,195,235,0.4);}
+  .hero-inner{position:relative;z-index:1;max-width:780px;}
+  .breadcrumb{color:#7f96ac;font-size:13px;margin-bottom:22px;}
+  .breadcrumb a{color:#a9bdd2;text-decoration:none;}
+  .breadcrumb a:hover{color:var(--accent);}
+  .kicker{
+    color:var(--accent);font-family:var(--font-display);font-weight:600;
+    font-size:13px;letter-spacing:3px;text-transform:uppercase;margin-bottom:18px;
+  }
+  .hero h1{color:#f7fafc;font-size:44px;line-height:1.14;font-weight:700;letter-spacing:-0.3px;}
+  .hero h1 em{color:var(--accent);font-style:normal;}
+  .hero-sub{color:#c3d4e4;font-size:18px;font-weight:400;line-height:1.65;max-width:640px;margin-top:20px;}
+  .stat-row{display:flex;gap:0;margin-top:40px;border-top:1px solid rgba(150,190,225,0.22);padding-top:26px;flex-wrap:wrap;row-gap:18px;}
+  .stat{padding-right:36px;margin-right:36px;border-right:1px solid rgba(150,190,225,0.18);}
+  .stat:last-child{border-right:none;margin-right:0;padding-right:0;}
+  .stat b{display:block;color:#fff;font-family:var(--font-display);font-size:26px;font-weight:700;font-variant-numeric:tabular-nums;}
+  .stat span{color:#93a9bd;font-size:12.5px;letter-spacing:0.3px;}
+  .hero-ctas{display:flex;gap:16px;margin-top:38px;flex-wrap:wrap;align-items:center;}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;
+    font-family:var(--font-body);font-weight:600;font-size:15px;
+    padding:13px 26px;border-radius:8px;text-decoration:none;
+    transition:transform .15s ease, box-shadow .15s ease;
+    border:1.5px solid transparent;cursor:pointer;
+  }
+  .btn:hover{transform:translateY(-1px);}
+  .btn-ghost-dark{color:#eaf3fa;border-color:rgba(150,190,225,0.4);}
+  .btn-ghost-dark:hover{border-color:var(--accent);color:var(--accent);}
+  .btn-accent{background:var(--accent-deep);color:#04121f;}
+  .btn-accent:hover{background:var(--accent);}
+  .price-note{color:#93a9bd;font-size:13px;}
+
+  /* ---------- section shell ---------- */
+  section{padding:76px 0;}
+  .section-head{max-width:680px;margin:0 auto 48px;text-align:center;}
+  .section-head.left{margin-left:0;text-align:left;}
+  .section-head .kicker{justify-content:center;}
+  .section-head.left .kicker{justify-content:flex-start;}
+  .section-head h2{font-size:31px;color:var(--ink);letter-spacing:-0.2px;}
+  .section-head p{color:var(--muted);font-size:16.5px;margin-top:14px;}
+  .alt-bg{background:#eef3f8;}
+
+  /* ---------- callout ---------- */
+  .callout{
+    background:#f4f8fc;border-left:4px solid var(--accent-deep);border-radius:0 10px 10px 0;
+    padding:24px 28px;margin:0 auto;max-width:820px;
+  }
+  .callout p{color:#2c4a6b;font-size:15.5px;line-height:1.7;}
+  .callout p + p{margin-top:12px;}
+  .callout strong{color:var(--ink);}
+  .callout.gold{border-left-color:#c98a1c;background:#fdf7ec;}
+  .callout.gold p{color:#5c4413;}
+
+  /* ---------- table of contents ---------- */
+  .toc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;max-width:900px;margin:0 auto;}
+  .toc-item{
+    display:flex;gap:16px;align-items:flex-start;background:var(--paper-card);
+    border:1px solid var(--line);border-radius:10px;padding:18px 20px;
+  }
+  .toc-num{
+    flex-shrink:0;width:32px;height:32px;border-radius:50%;background:var(--navy);color:var(--accent);
+    display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-weight:700;font-size:13px;
+  }
+  .toc-item h4{font-size:15px;color:var(--ink);margin-bottom:4px;}
+  .toc-item p{font-size:13.5px;color:var(--muted);line-height:1.5;}
+
+  /* ---------- tables ---------- */
+  .table-scroll{overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch;}
+  table.data{width:100%;border-collapse:collapse;min-width:640px;background:var(--paper-card);border-radius:10px;overflow:hidden;}
+  table.data caption{caption-side:top;text-align:left;font-size:13px;color:var(--muted);margin-bottom:10px;}
+  table.data th{
+    background:var(--navy);color:#eaf3fa;font-family:var(--font-display);font-weight:600;
+    font-size:12.5px;letter-spacing:0.4px;text-transform:uppercase;text-align:left;padding:13px 16px;
+  }
+  table.data td{padding:14px 16px;font-size:14px;color:#2c4a6b;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.55;}
+  table.data tr:last-child td{border-bottom:none;}
+  table.data tr:nth-child(even) td{background:#fafcfe;}
+  table.data td strong{color:var(--ink);}
+
+  /* ---------- number / stat highlight row ---------- */
+  .number-band{background:var(--navy-deep);border-radius:16px;padding:36px 40px;}
+  .number-row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:24px;}
+  .number-item{flex:1;min-width:130px;text-align:center;}
+  .number-item b{display:block;color:var(--accent);font-family:var(--font-display);font-size:32px;font-weight:700;}
+  .number-item span{color:#9db2c6;font-size:12.5px;letter-spacing:0.3px;display:block;margin-top:6px;line-height:1.4;}
+
+  /* ---------- FAQ ---------- */
+  .faq-list{max-width:820px;margin:0 auto;display:flex;flex-direction:column;gap:10px;}
+  .faq-item{background:var(--paper-card);border:1px solid var(--line);border-radius:10px;padding:4px 22px;}
+  .faq-item summary{
+    font-family:var(--font-display);font-weight:600;font-size:15px;color:var(--ink);
+    padding:16px 0;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;
+  }
+  .faq-item summary::-webkit-details-marker{display:none;}
+  .faq-item summary::after{content:"+";font-size:20px;color:var(--accent-deep);flex-shrink:0;}
+  .faq-item[open] summary::after{content:"\2212";}
+  .faq-item p{font-size:14.5px;color:var(--muted);line-height:1.65;padding-bottom:18px;}
+
+  /* ---------- cross-link cards ---------- */
+  .crosslinks{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;}
+  .crosslink-card{
+    display:block;text-decoration:none;background:var(--paper-card);border:1px solid var(--line);border-radius:12px;
+    padding:22px 24px;transition:border-color .15s ease, transform .15s ease;
+  }
+  .crosslink-card:hover{border-color:var(--accent-deep);transform:translateY(-2px);}
+  .crosslink-card .ck-kicker{color:var(--accent-deep);font-family:var(--font-display);font-weight:600;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:8px;}
+  .crosslink-card h4{font-size:15.5px;color:var(--ink);margin-bottom:8px;}
+  .crosslink-card p{font-size:13.5px;color:var(--muted);line-height:1.5;}
+  .crosslink-card .ck-arrow{color:var(--accent-deep);font-size:13px;font-weight:600;margin-top:12px;display:inline-block;}
+
+  /* ---------- CTA band ---------- */
+  .cta-band{background:var(--navy-deep);border-radius:20px;padding:52px 48px;text-align:center;}
+  .cta-band h2{color:#f7fafc;font-size:28px;margin-bottom:12px;}
+  .cta-band p{color:#9db2c6;font-size:15.5px;max-width:520px;margin:0 auto 28px;}
+  .coming-soon-badge{display:inline-block;background:rgba(79,200,255,0.14);color:var(--accent);font-family:var(--font-display);font-weight:700;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;padding:7px 16px;border-radius:20px;margin-bottom:18px;}
+
+  /* ---------- trust / footer ---------- */
+  .trust{padding:48px 0;text-align:center;}
+  .trust p{color:var(--muted);font-size:14.5px;max-width:680px;margin:0 auto;}
+  .trust strong{color:var(--ink);}
+  footer{background:var(--navy-deep);padding:44px 0;}
+  .footer-row{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;}
+  .footer-row .brand-word{color:#c7d6e5;}
+  footer .keywords{color:#5b7186;font-size:12px;line-height:1.7;max-width:560px;}
+  footer .copyright{color:#5b7186;font-size:12.5px;}
+  footer .footlinks{display:flex;flex-wrap:wrap;gap:10px 18px;font-size:13px;margin-top:14px;}
+  footer .footlinks a{color:#7f96ac;text-decoration:none;}
+  footer .footlinks a:hover{color:var(--accent);}
+
+  @media (max-width:900px){
+    .toc-grid{grid-template-columns:1fr;}
+    .hero h1{font-size:32px;}
+    .stat{padding-right:22px;margin-right:22px;}
+    .cta-band{padding:40px 26px;}
+  }
+  @media (max-width:560px){
+    .wrap,.wrap-narrow{padding:0 20px;}
+    .stat{width:42%;border-right:none;padding-right:0;margin-right:0;}
+    .topnav{display:none;}
+  }
+
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <a class="brand" href="https://sapcertificationsnow.github.io/sap-certifications-now/">
+      <span class="brand-ring">SCN</span>
+      <span class="brand-word">SAP CERTIFICATION NOW</span>
+    </a>
+    <nav class="topnav">
+      <a href="https://sapcertificationsnow.github.io/sap-certifications-now/#guides">Compare All Guides</a>
+      <a href="https://sapcertificationsnow.github.io/sap-certifications-now/autonomous-enterprise-spend-en.html">Autonomous Enterprise &amp; Spend</a>
+      <a href="https://sapcertificationsnow.github.io/sap-certifications-now/sap-business-ai-platform-exam-en.html" style="color:var(--accent);">Business AI Platform</a>
+    </nav>
+  </div>
+</div>
+
+<header class="hero" id="top">
+  <div class="stars" id="stars"></div>
+  <div class="wrap hero-inner">
+    <div class="breadcrumb"><a href="https://sapcertificationsnow.github.io/sap-certifications-now/">All Guides</a> / Business AI Platform</div>
+    <div class="kicker">The AI Exam Playbook &middot; Volume 1 &middot; C_BCAIP</div>
+    <h1>Master the New SAP AI Exam &mdash; Starting With <em>Business AI</em></h1>
+    <p class="hero-sub">
+      In 2026, SAP replaced the exam for an entire certification family with a live, voice-based
+      conversation with an AI proctor. This guide gives you the framework that family of exams shares
+      in common, plus a full deep dive into the first certification built around it: SAP Business AI
+      Platform (C_BCAIP).
+    </p>
+    <div class="stat-row">
+      <div class="stat"><b>20</b><span>Pages, cover to FAQ</span></div>
+      <div class="stat"><b>5</b><span>Universal chapters, any exam in the family</span></div>
+      <div class="stat"><b>3</b><span>Business AI pillars covered in depth</span></div>
+      <div class="stat"><b>9+</b><span>Certifications sharing this foundation</span></div>
+    </div>
+    <div class="hero-ctas">
+      <a class="btn btn-accent" href="https://instagram.com/sapcertificationsnow" target="_blank" rel="noopener">Follow the Launch on Instagram</a>
+      <a class="btn btn-ghost-dark" href="#topics">See what's inside</a>
+    </div>
+    <p class="price-note">Coming soon &middot; pricing to be announced</p>
+  </div>
+</header>
+
+<section>
+  <div class="wrap-narrow">
+    <div class="section-head left">
+      <div class="kicker">Why This Guide Exists</div>
+      <h2>Built the Way the Exam Is Actually Structured</h2>
+    </div>
+    <p style="color:#2c4a6b;font-size:16px;line-height:1.75;margin-bottom:18px;">Most SAP exam-prep material is still built for multiple-choice tests: question banks, flashcards, "pick the right answer" drills. The exam behind this certification family doesn't work that way &mdash; it's a live conversation with an AI proctor, and there's no fixed set of questions to memorize. This guide is organized around what the exam actually rewards: naming the right frameworks, citing real numbers, and connecting capabilities to outcomes a C-level executive cares about.</p>
+    <p style="color:#2c4a6b;font-size:16px;line-height:1.75;">Chapters 1&ndash;5 are universal &mdash; they're built from a real exam transcript and real evaluator feedback from an actual attempt at the SAP Spend Management certification (C_BCSPM), and they apply to every certification in SAP's "Positioning SAP Business Suite" family. Appendix A then goes deep on the first certification in the series: SAP Business AI Platform (C_BCAIP), built directly from SAP's own official course material.</p>
+  </div>
+</section>
+
+<section class="alt-bg">
+  <div class="wrap-narrow">
+    <div class="callout gold">
+      <p><strong>The Myth to Bust:</strong> this exam barely tests product screens at all. It tests whether you can explain, using named frameworks, how the Autonomous Enterprise works and connect that to business outcomes. Memorizing every Joule Studio menu is not the path &mdash; understanding the three pillars and structuring a consultative answer is.</p>
+    </div>
+  </div>
+</section>
+
+<section id="topics">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">The 4 Official Topics</div>
+      <h2>Exactly What Gets Asked</h2>
+      <p>Every certification in this family is built from the same four-topic structure &mdash; only the business area behind topics 2&ndash;4 changes.</p>
+    </div>
+    <div class="toc-grid">
+      <div class="toc-item"><div class="toc-num">1</div><div><h4>Autonomous Enterprise</h4><p>The universal operating model &mdash; People, Assistants, Agents &mdash; and how governance is embedded, not bolted on. Identical in spirit across every exam in the family.</p></div></div>
+      <div class="toc-item"><div class="toc-num">2</div><div><h4>Business AI Value Case</h4><p>Why AI investment in this area stalls before it scales, and what structural conditions unlock it.</p></div></div>
+      <div class="toc-item"><div class="toc-num">3</div><div><h4>Leadership Priorities</h4><p>How the platform's capabilities map to outcomes the relevant C-level executive is accountable for.</p></div></div>
+      <div class="toc-item"><div class="toc-num">4</div><div><h4>Commercial Considerations</h4><p>SAP's qualification tools and commercial model, explained in plain business terms.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt-bg">
+  <div class="wrap-narrow">
+    <div class="section-head left">
+      <div class="kicker">Chapter 3 Deep Dive</div>
+      <h2>The Three-Layer Operating Model</h2>
+    </div>
+    <div class="callout">
+      <p><strong>The sentence worth having ready:</strong> &ldquo;People will direct, a system will coordinate, and agents will execute.&rdquo; People hold accountability and judgment, Assistants coordinate the work, and Agents reliably execute multi-step tasks &mdash; the model every evaluator wants named explicitly before you explain it further.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap-narrow">
+    <div class="section-head left">
+      <div class="kicker">From Real Evaluator Feedback</div>
+      <h2>The 4 Rules That Separate a Strong Answer From a Weak One</h2>
+    </div>
+    <div class="callout gold">
+      <p>Pulled directly from real assessment feedback: name the framework before you explain it, back urgency with real numbers instead of adjectives, keep C-level answers outcome-grounded instead of feature lists, and always distinguish a permanent commercial principle from this quarter's promotion. This guide builds every chapter around these four rules.</p>
+    </div>
+  </div>
+</section>
+
+<section class="alt-bg">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">The Cheat Sheet of Numbers</div>
+      <h2>Exam Mechanics &amp; Business AI Platform, at a Glance</h2>
+      <p>A single page to review in the last five minutes before the exam &mdash; confirmed live on the official SAP certification page.</p>
+    </div>
+    <div class="number-band">
+      <div class="number-row">
+        <div class="number-item"><b>60%</b><span>pass score, C_BCAIP</span></div>
+        <div class="number-item"><b>2hr</b><span>total exam duration</span></div>
+        <div class="number-item"><b>3</b><span>Business AI Platform pillars</span></div>
+        <div class="number-item"><b>30B+</b><span>integration messages processed monthly</span></div>
+        <div class="number-item"><b>11.8K+</b><span>business accelerators available</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Appendix A Preview</div>
+      <h2>The 3 Pillars Behind SAP Business AI Platform</h2>
+      <p>Extracted directly from SAP's own official Learning Journey course &mdash; not a third party's interpretation of it.</p>
+    </div>
+    <div class="table-scroll">
+      <table class="data">
+        <thead><tr><th>Pillar</th><th>In one sentence</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Build</strong></td><td>Joule Studio + SAP Integration Suite &mdash; turning ideas into AI agents, applications, and workflows grounded in business context.</td></tr>
+          <tr><td><strong>Contextualize &amp; Reason</strong></td><td>SAP Business Data Cloud + SAP Knowledge Graph &mdash; anchoring AI in a unified business data fabric so it understands process, not just data.</td></tr>
+          <tr><td><strong>Govern</strong></td><td>SAP AI Agent Hub + Joule Studio runtime &mdash; visibility, control, and continuous value tracking across every agent's full lifecycle.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="color:var(--muted);font-size:14.5px;margin-top:22px;text-align:center;">Plus a full worked case study &mdash; the Distribution Alignment Agent for Life Sciences &mdash; mapped step by step to all three pillars, and a reusable template for answering any "give me an example" question.</p>
+  </div>
+</section>
+
+<section class="alt-bg">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Who This Is For</div>
+      <h2>The Shared Foundation for 9+ SAP Certifications</h2>
+      <p>Chapters 1&ndash;5 aren't specific to Business AI &mdash; they're the common core across the entire "Positioning SAP Business Suite" family.</p>
+    </div>
+    <div class="table-scroll">
+      <table class="data">
+        <thead><tr><th>Code</th><th>Certification Area</th></tr></thead>
+        <tbody>
+          <tr><td><strong>C_BCAIP</strong></td><td>SAP Business AI Platform &mdash; covered in full in this guide</td></tr>
+          <tr><td><strong>C_BCSBS</strong></td><td>Positioning the Autonomous Enterprise</td></tr>
+          <tr><td><strong>C_BCSPM</strong></td><td>Autonomous Spend Management</td></tr>
+          <tr><td><strong>C_BCFIN</strong></td><td>Autonomous Financial Management</td></tr>
+          <tr><td><strong>C_BCSBN</strong></td><td>Autonomous Supply Chain Management</td></tr>
+          <tr><td><strong>C_BCSCX</strong></td><td>Autonomous Customer Experience</td></tr>
+          <tr><td><strong>C_BCSSS</strong></td><td>Autonomous Sustainability</td></tr>
+          <tr><td><strong>C_BCBTP</strong></td><td>Business Technology Platform &mdash; next volume in this series</td></tr>
+          <tr><td><strong>C_BCBDC</strong></td><td>Business Data Cloud</td></tr>
+          <tr><td><strong>C_BCBTM</strong></td><td>Business Transformation Management</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="cta-band">
+      <div class="coming-soon-badge">Coming Soon</div>
+      <h2>Be the First to Know When It Launches</h2>
+      <p>Pricing and the purchase link are being finalized. Follow along on Instagram or YouTube for the launch announcement.</p>
+      <a class="btn btn-accent" href="https://instagram.com/sapcertificationsnow" target="_blank" rel="noopener">Follow @sapcertificationsnow</a>
+    </div>
+  </div>
+</section>
+
+<section class="alt-bg">
+  <div class="wrap-narrow">
+    <div class="section-head">
+      <div class="kicker">FAQ</div>
+      <h2>Before You Buy</h2>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item"><summary>Is this a question bank or a set of exact exam questions?</summary><p>No &mdash; and it couldn't be, by design. The exam is a dynamic conversation, not a fixed set of multiple-choice questions. This guide gives you the frameworks, the vocabulary, and the method evaluators actually reward, built from a real transcript and real feedback.</p></details>
+      <details class="faq-item"><summary>Do I need deep SAP Business AI Platform product knowledge already?</summary><p>No. Appendix A was built specifically to cover what the course requires &mdash; you don't need prior hands-on experience with Joule Studio or SAP Integration Suite to use this guide.</p></details>
+      <details class="faq-item"><summary>I'm preparing for a different certification in this family &mdash; is this guide useful?</summary><p>Yes. Chapters 1&ndash;5 are universal by design and apply to every certification in the "Positioning SAP Business Suite" family. Only the appendix changes per certification.</p></details>
+      <details class="faq-item"><summary>How current is the material in this guide?</summary><p>Appendix A was extracted directly from the live, official SAP Learning course in December 2026. Certification codes and exam details on SAP's site do change &mdash; this exact certification was previously catalogued under a different code &mdash; so always cross-check the current code and pass score on the official certification page before you register.</p></details>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Keep Going</div>
+      <h2>Pair It With</h2>
+    </div>
+    <div class="crosslinks">
+      <a class="crosslink-card" href="https://sapcertificationsnow.github.io/sap-certifications-now/autonomous-enterprise-spend-en.html">
+        <div class="ck-kicker">Based on the Real Exam</div>
+        <h4>Autonomous Enterprise &amp; Autonomous Spend</h4>
+        <p>21 real exam questions from two actual attempts, with model answers anchored to named frameworks.</p>
+        <span class="ck-arrow">See the guide &rarr;</span>
+      </a>
+      <a class="crosslink-card" href="https://sapcertificationsnow.github.io/sap-certifications-now/guide-30-scenarios-en.html">
+        <div class="ck-kicker">Executive Reasoning Practice</div>
+        <h4>The Definitive Guide &mdash; 30 Scenarios</h4>
+        <p>The 5-Step Framework and stakeholder value-lever map for the classic functional exam format.</p>
+        <span class="ck-arrow">See the guide &rarr;</span>
+      </a>
+      <a class="crosslink-card" href="https://sapcertificationsnow.github.io/sap-certifications-now/#guides">
+        <div class="ck-kicker">Compare Everything</div>
+        <h4>All SAP Certifications Now Guides</h4>
+        <p>See every guide side by side and pick the right starting point for your certification path.</p>
+        <span class="ck-arrow">Go to the hub &rarr;</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-row">
+      <a class="brand" href="https://sapcertificationsnow.github.io/sap-certifications-now/">
+        <span class="brand-ring">SCN</span>
+        <span class="brand-word">SAP CERTIFICATION NOW</span>
+      </a>
+      <p class="keywords">Relevant for candidates preparing for C_BCAIP, C_BCSPM, C_BCSBS, C_BCFIN, C_BCSBN, C_BCSCX, C_BCSSS, C_BCBTP, C_BCBDC and C_BCBTM — the full "Positioning SAP Business Suite" certification family.</p>
+    </div>
+    <div class="footlinks">
+      <a href="https://www.youtube.com/@SAPCertificationsNow" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://instagram.com/sapcertificationsnow" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://sapcertificationsnow.github.io/sap-certifications-now/">Compare all guides</a>
+      <a href="https://sapcertificationsnow.github.io/sap-certifications-now/guide-30-scenarios-en.html">Definitive Guide</a>
+      <a href="https://sapcertificationsnow.github.io/sap-certifications-now/additional-scenarios-en.html">Additional Scenarios</a>
+      <a href="https://sapcertificationsnow.github.io/sap-certifications-now/autonomous-enterprise-spend-en.html">Autonomous Enterprise &amp; Spend</a>
+      <a href="https://sapcertificationsnow.github.io/sap-certifications-now/sap-business-ai-platform-exam-en.html">Business AI Platform</a>
+      <a href="https://sapcertificationsnow.github.io/sap-certifications-now/c-bcspm-exam.html">C_BCSPM exam guide</a>
+      <a href="https://sapcertificationsnow.github.io/sap-certifications-now/c-bcsbs-exam.html">C_BCSBS exam guide</a>
+    </div>
+    <p class="copyright" style="margin-top:18px;">© 2026 SAP Certifications Now. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+  var field = document.getElementById('stars');
+  if (field) {
+    var rand = function(a,b){ return Math.random()*(b-a)+a; };
+    for (var i=0;i<50;i++){
+      var s = document.createElement('div');
+      s.className = 'star';
+      s.style.left = rand(0,100)+'%';
+      s.style.top = rand(0,100)+'%';
+      s.style.opacity = rand(0.15,0.55);
+      field.appendChild(s);
+    }
+  }
+</script>
+<div id="scn-consent" style="display:none;position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:640px;margin:0 auto;background:#050c17;color:#eaf3fa;border:1px solid rgba(150,190,225,.35);border-radius:12px;padding:16px 18px;font:14px/1.5 Inter,'Segoe UI',system-ui,sans-serif;box-shadow:0 8px 28px rgba(0,0,0,.35)">
+  <p style="margin:0 0 12px">We use analytics cookies (Google Analytics) to understand which content helps most. Is that OK?</p>
+  <div style="display:flex;gap:10px;flex-wrap:wrap">
+    <button type="button" data-c="granted" style="background:#3fa3e8;color:#04121f;border:0;border-radius:7px;padding:9px 18px;font-weight:600;cursor:pointer">Accept</button>
+    <button type="button" data-c="denied" style="background:transparent;color:#eaf3fa;border:1px solid rgba(150,190,225,.45);border-radius:7px;padding:9px 18px;font-weight:600;cursor:pointer">Decline</button>
+  </div>
+</div>
+<script>
+(function(){var b=document.getElementById('scn-consent');var s=null;try{s=localStorage.getItem('scn_consent');}catch(e){}
+if(s)return;b.style.display='block';
+b.addEventListener('click',function(e){var v=e.target.getAttribute&&e.target.getAttribute('data-c');if(!v)return;
+try{localStorage.setItem('scn_consent',v);}catch(e){}
+if(v==='granted')gtag('consent','update',{analytics_storage:'granted'});b.style.display='none';});})();
+</script>
+</body>
+</html>
